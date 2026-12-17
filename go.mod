@@ -1,9 +1,9 @@
 module github.com/astrona-io/perses-plugin-flux
 
-go 1.27.3
+go 1.27.5
 
 require (
-	github.com/perses/perses v0.55.1
+	github.com/perses/perses v0.55.2
 	github.com/perses/spec v0.3.0
 )
 
