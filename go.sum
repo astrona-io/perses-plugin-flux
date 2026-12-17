@@ -12,6 +12,7 @@ github.com/perses/common v0.31.2/go.mod h1:KgLB0ojBFzg93UwTNK8uAE1yuGexBiwqHiAvT
 github.com/perses/perses v0.55.0-rc.0/go.mod h1:pzMcH+ZAWMl9Va4XAnVoMCbnoHTn7lH2bdoTZtULQ9w=
 github.com/perses/perses v0.55.1 h1:FuXS5KB1gT4OGx/GJS7u/UVhZ1aGqVlDRSjIzEaYXcY=
 github.com/perses/perses v0.55.1/go.mod h1:/8Ow2NFrG3ViGK0KgTau6L9a1WVLpB293oQ5x5Bhe50=
+github.com/perses/perses v0.55.2/go.mod h1:gsF86snWFgWGwn/acOTw/BQdmXPyPimGWB09iHOesRU=
 github.com/perses/spec v0.3.0-rc.1/go.mod h1:bbTvfdCprae8P4JHknL2VnIkLkTLXqV4stpOlZyxibo=
 github.com/perses/spec v0.3.0/go.mod h1:bbTvfdCprae8P4JHknL2VnIkLkTLXqV4stpOlZyxibo=
 github.com/prometheus/client_golang v1.24.1/go.mod h1:F+oSRECHg4sse5ucfYpYDeIv/hu68Zo0uoHKetWnzcE=
